@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #F4ECDE;
+  color: #231610;
+}
+
+::selection {
+  background-color: #C9922A;
+  color: #F4ECDE;
+}
+
+/* thin gold scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #F4ECDE;
+}
+::-webkit-scrollbar-thumb {
+  background: #C9922A;
+  border-radius: 8px;
+  border: 2px solid #F4ECDE;
+}
+
+.text-outline {
+  -webkit-text-stroke: 1px #C9922A;
+  color: transparent;
+}
+
+.eyebrow {
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  font-size: 0.7rem;
+}
+
+.paisley-mask {
+  mask-image: radial-gradient(circle at center, black 60%, transparent 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
