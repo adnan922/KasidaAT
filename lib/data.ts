@@ -8,8 +8,8 @@ export type Piece = {
 
 // All photography sourced from Unsplash (unsplash.com) — free-to-use license.
 export const heroImage =
-  "https://images.unsplash.com/photo-1759840278276-fe8d58873dc3?auto=format&fit=crop&w=1600&q=80";
-
+  "https://images.unsplash.com/photo-1720982019481-18e822dfeef9?auto=format&fit=crop&w=1600&q=80";
+  
 export const pieces: Piece[] = [
   {
     id: "01",
